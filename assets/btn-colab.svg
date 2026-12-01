@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 300 64" width="300" height="64" role="img" aria-label="Open in Colab. Start researching">
+<title>Open in Colab. Start researching</title>
+<style>
+
+.shine { animation: sweep 3.5s ease-in-out infinite; }
+@keyframes sweep { 0% { transform: translateX(-160px); } 55%,100% { transform: translateX(420px); } }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39FF88"/><stop offset="1" stop-color="#1FB8A8"/></linearGradient>
+<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect x="2" y="2" width="296" height="60" rx="14"/></clipPath>
+</defs>
+<rect x="2" y="2" width="296" height="60" rx="14" fill="url(#g)"/>
+<g clip-path="url(#c)"><rect class="shine" x="0" y="-10" width="90" height="90" fill="url(#s)" transform="skewX(-20)"/></g>
+<rect x="2" y="2" width="296" height="60" rx="14" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+<path d="M30 22 L46 32 L30 42 Z" fill="#0B0718"/>
+<text x="64" y="30" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#0B0718">Open in Colab</text>
+<text x="64" y="49" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0B0718" fill-opacity=".8">Start researching</text>
+</svg>

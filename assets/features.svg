@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Web research, Wikipedia context, autonomous loop, structured report, citation check, safe keys">
+<title>Web research, Wikipedia context, autonomous loop, structured report, citation check, safe keys</title>
+<style>
+
+.card { opacity: 0; animation: rise .7s cubic-bezier(.2,.8,.2,1) forwards; }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+.ico { animation: pulse 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.12); } }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="3" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter></defs>
+<g class="card" style="animation-delay:0.00s">
+  <rect x="2" y="6" width="372" height="168" rx="18" fill="#1A1036" stroke="#39FF88" stroke-opacity=".45" stroke-width="1.5"/>
+  <rect x="2" y="28" width="4" height="40" rx="2" fill="#39FF88"/>
+  <g transform="translate(52,50)"><g class="ico" style="animation-delay:0.0s"><circle cx="-4" cy="-4" r="9" fill="none" stroke="#39FF88" stroke-width="4"/><path d="M3 3 L13 13" stroke="#39FF88" stroke-width="5" stroke-linecap="round"/></g></g>
+  <text x="88" y="58" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#F3EEFF">Web research</text>
+  <text x="30" y="106.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#B8A9E0" text-anchor="start">Tavily search for developer insight,</text>
+<text x="30" y="129.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#B8A9E0" text-anchor="start">reviews and design analysis.</text>
+</g>
+<g class="card" style="animation-delay:0.15s">
+  <rect x="413" y="6" width="372" height="168" rx="18" fill="#1A1036" stroke="#4FE3FF" stroke-opacity=".45" stroke-width="1.5"/>
+  <rect x="413" y="28" width="4" height="40" rx="2" fill="#4FE3FF"/>
+  <g transform="translate(463,50)"><g class="ico" style="animation-delay:0.4s"><path d="M-11 -15 H5 L12 -8 V15 H-11 Z" fill="none" stroke="#4FE3FF" stroke-width="3.5" stroke-linejoin="round"/><path d="M-5 -3 H6 M-5 4 H6 M-5 10 H2" stroke="#4FE3FF" stroke-width="3"/></g></g>
+  <text x="499" y="58" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#F3EEFF">Wikipedia context</text>
+  <text x="441" y="106.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#B8A9E0" text-anchor="start">Background on games, studios</text>
+<text x="441" y="129.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#B8A9E0" text-anchor="start">and genres.</text>
+</g>
+<g class="card" style="animation-delay:0.30s">
+  <rect x="824" y="6" width="372" height="168" rx="18" fill="#1A1036" stroke="#FF4FD8" stroke-opacity=".45" stroke-width="1.5"/>
+  <rect x="824" y="28" width="4" height="40" rx="2" fill="#FF4FD8"/>
+  <g transform="translate(874,50)"><g class="ico" style="animation-delay:0.8s"><path d="M-12 -2 A12 12 0 0 1 10 -7" fill="none" stroke="#FF4FD8" stroke-width="4"/><path d="M12 2 A12 12 0 0 1 -10 7" fill="none" stroke="#FF4FD8" stroke-width="4"/><path d="M10 -14 L11 -6 L3 -5 Z M-10 14 L-11 6 L-3 5 Z" fill="#FF4FD8"/></g></g>
+  <text x="910" y="58" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#F3EEFF">Autonomous loop</text>
+  <text x="852" y="106.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#B8A9E0" text-anchor="start">Picks its own tools and searches</text>
+<text x="852" y="129.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#B8A9E0" text-anchor="start">again when evidence is thin.</text>
+</g>
+<g class="card" style="animation-delay:0.45s">
+  <rect x="2" y="204" width="372" height="168" rx="18" fill="#1A1036" stroke="#FFE15A" stroke-opacity=".45" stroke-width="1.5"/>
+  <rect x="2" y="226" width="4" height="40" rx="2" fill="#FFE15A"/>
+  <g transform="translate(52,248)"><g class="ico" style="animation-delay:1.2s"><rect x="-14" y="2" width="7" height="12" fill="#FFE15A"/><rect x="-3.5" y="-6" width="7" height="20" fill="#FFE15A"/><rect x="7" y="-14" width="7" height="28" fill="#FFE15A"/></g></g>
+  <text x="88" y="256" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#F3EEFF">Structured report</text>
+  <text x="30" y="304.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#B8A9E0" text-anchor="start">Summary, findings, comparisons,</text>
+<text x="30" y="327.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#B8A9E0" text-anchor="start">design insights and limits.</text>
+</g>
+<g class="card" style="animation-delay:0.60s">
+  <rect x="413" y="204" width="372" height="168" rx="18" fill="#1A1036" stroke="#9D7BFF" stroke-opacity=".45" stroke-width="1.5"/>
+  <rect x="413" y="226" width="4" height="40" rx="2" fill="#9D7BFF"/>
+  <g transform="translate(463,248)"><g class="ico" style="animation-delay:1.6s"><circle cx="0" cy="0" r="15" fill="none" stroke="#9D7BFF" stroke-width="3.5"/><path d="M-7 0 L-2 6 L8 -6" stroke="#9D7BFF" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  <text x="499" y="256" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#F3EEFF">Citation check</text>
+  <text x="441" y="304.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#B8A9E0" text-anchor="start">Flags any cited URL that no tool</text>
+<text x="441" y="327.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#B8A9E0" text-anchor="start">actually returned.</text>
+</g>
+<g class="card" style="animation-delay:0.75s">
+  <rect x="824" y="204" width="372" height="168" rx="18" fill="#1A1036" stroke="#FF8A5B" stroke-opacity=".45" stroke-width="1.5"/>
+  <rect x="824" y="226" width="4" height="40" rx="2" fill="#FF8A5B"/>
+  <g transform="translate(874,248)"><g class="ico" style="animation-delay:2.0s"><circle cx="-6" cy="0" r="8" fill="none" stroke="#FF8A5B" stroke-width="4"/><path d="M2 0 H16 M11 0 V7 M16 0 V6" stroke="#FF8A5B" stroke-width="4" fill="none"/></g></g>
+  <text x="910" y="256" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#F3EEFF">Safe keys</text>
+  <text x="852" y="304.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#B8A9E0" text-anchor="start">Reads keys from Colab Secrets</text>
+<text x="852" y="327.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#B8A9E0" text-anchor="start">or a hidden prompt.</text>
+</g>
+</svg>
