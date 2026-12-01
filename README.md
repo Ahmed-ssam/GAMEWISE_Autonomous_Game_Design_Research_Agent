@@ -132,21 +132,7 @@ validation = verify_report_citations(result, report)
 | Background | [`wikipedia`](https://pypi.org/project/wikipedia/) |
 | Validation | A regex URL extractor that compares the report against tool messages |
 
-## Limitations
 
-- The model can still hallucinate. The citation check only confirms that a URL was retrieved.
-- Search results can be biased, out of date, promotional or incomplete.
-- Wikipedia is used for background, not for detailed design claims.
-- The game research search is a reworded Tavily query, not a separate search engine.
-- API quotas and rate limits depend on your Groq and Tavily accounts.
-
-### Ideas for next steps
-
-1. Score each source's quality.
-2. Make the agent look for counterexamples.
-3. Return findings and sources in a structured output schema.
-4. Add game-specific sources such as developer blogs or GDC talks.
-5. Wrap the notebook in a small Gradio UI.
 
 ## Project structure
 
